@@ -1,0 +1,6 @@
+# Editor settings
+.vscode/
+
+# Windows leftovers
+desktop.ini
+Thumbs.db
